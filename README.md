@@ -12,12 +12,12 @@
 After comparing 3 issues I found, I have selected the Sorting Algorithm Visualizer Project. It is a clear and beginner-friendly feature request that still gives me meaningful frontend development experience. The repository already has many games and UI components, but the issue points out that it lacks interactive educational tools focused on fundamental computer science concepts. This project helps fill that gap by adding a visual tool that teaches how sorting algorithms work step by step. This issue also matches my current learning goals because it uses vanilla HTML, CSS, and JavaScript instead of a large framework. The proposed project will require me to practice DOM manipulation, asynchronous JavaScript with `async/await` and Promises, UI design, responsive styling, and basic algorithm implementation. I also like that the final result will be easy to demo because users will be able to generate bars and watch Bubble Sort and Selection Sort animate directly in the browser. The issue has clear acceptance criteria: randomized bars, real-time animation, Bubble Sort, Selection Sort, color-coded visual states, a responsive dark-themed UI, and zero external dependencies. The scope of the task is small and realisitic because it only adding a feature to an exisiting project.  
 
 
-Check 1: The repository is missing a Sorting Algorithm Visualizer that lets users see how sorting algorithms move through an array step by step. There should be a new project under the `Projects/` directory where users can generate a random set of bars and run Bubble Sort or Selection Sort while watching the bars change color and move into sorted order.
-Check 2: The expected project features are: Generate a randomized array of bars, Animate sorting in real time, Implement Bubble Sort, Implement Selection Sort, Use colors to show comparing, scanning, and sorted states, Build the project with vanilla HTML, CSS, and JavaScript, and Avoid external dependencies or build tools.
-Check 3: This issue matches my skills and learning goals because it uses HTML, CSS, and JavaScript. I can realistically build this with help from documentation and Claude.
-Check 4: It was opened on June 7, 2026, has good first issue and testing labels, no assignee, and no branches or pull requests listed
-Check 5: The issue has helpful context because it explains both the motivation and the proposed solution. It explains that beginners often struggle to understand sorting algorithms by only reading code, and that a visual step-by-step tool would make the concept easier to understand.
-Check 6: The project has clear setup and contribution documentation. The repository is designed for static HTML, CSS, and JavaScript projects, so I do not need to install dependencies or run a build system. The contribution process expects projects to be placed inside the `Projects/` directory with their own files.
+- Check 1: The repository is missing a Sorting Algorithm Visualizer that lets users see how sorting algorithms move through an array step by step. There should be a new project under the `Projects/` directory where users can generate a random set of bars and run Bubble Sort or Selection Sort while watching the bars change color and move into sorted order.
+- Check 2: The expected project features are: Generate a randomized array of bars, Animate sorting in real time, Implement Bubble Sort, Implement Selection Sort, Use colors to show comparing, scanning, and sorted states, Build the project with vanilla HTML, CSS, and JavaScript, and Avoid external dependencies or build tools.
+- Check 3: This issue matches my skills and learning goals because it uses HTML, CSS, and JavaScript. I can realistically build this with help from documentation and Claude.
+- Check 4: It was opened on June 7, 2026, has good first issue and testing labels, no assignee, and no branches or pull requests listed
+- Check 5: The issue has helpful context because it explains both the motivation and the proposed solution. It explains that beginners often struggle to understand sorting algorithms by only reading code, and that a visual step-by-step tool would make the concept easier to understand.
+- Check 6: The project has clear setup and contribution documentation. The repository is designed for static HTML, CSS, and JavaScript projects, so I do not need to install dependencies or run a build system. The contribution process expects projects to be placed inside the `Projects/` directory with their own files.
 
 ---
 
@@ -26,34 +26,34 @@ Check 6: The project has clear setup and contribution documentation. The reposit
 **Issue:** Add tests for cwd_to_slug() edge cases and Windows paths #2
 **Issue Link:** https://github.com/senapati484/claude-recall/issues/2
 
-Check 1: This issue is missing automated tests for edge cases like Windows paths, WSL paths, spaces, and so on. The main fix would be addding pytest tests for these cases. 
-Check 2: Add pytest, create tests/test_utils.py, and write unit tests for one function
-Check 3: Python Testing matches my background and I can use Claude to help with my understanding 
-Check 4: It was opened on June 3, 2026, has good first issue and testing labels, no assignee, and no branches or pull requests listed
-Check 5: The issue gives suggested inputs and expected outputs, plus exactly where to implement tests.
-Check 6: The README has install requirements and project file references. The README mentions requirements like Python 3.8+, Claude Code, and Obsidian.
+- Check 1: This issue is missing automated tests for edge cases like Windows paths, WSL paths, spaces, and so on. The main fix would be addding pytest tests for these cases. 
+- Check 2: Add pytest, create tests/test_utils.py, and write unit tests for one function
+- Check 3: Python Testing matches my background and I can use Claude to help with my understanding 
+- Check 4: It was opened on June 3, 2026, has good first issue and testing labels, no assignee, and no branches or pull requests listed
+- Check 5: The issue gives suggested inputs and expected outputs, plus exactly where to implement tests.
+- Check 6: The README has install requirements and project file references. The README mentions requirements like Python 3.8+, Claude Code, and Obsidian.
 
 **Issue:** Add Copy Success Notification #5
 
 **Issue Link:** https://github.com/javvajishalini/GitMaster/issues/5
 
-Check 1: The app already has copy buttons for Git commands, but users need visual feedback after copying. The task would be a success message appears after copying and disappears automatically.
-Check 2: Add a notification/toast behavior for copy buttons, which is some frontend work. 
-Check 3: This is React/JavaScript frontend work, which I have a bit of in WEB101
-Check 4: The issue was opened on June 3, 2026, has no assignee, and shows no branches or pull requests already solving it.
-Check 5: The issue gives clear requirements: show success notification, auto-dismiss it, keep UI styling consistent, and make it work across all copy buttons.
-Check 6: The repo has a README and CONTRIBUTING.md. The README says the project uses React/Vite/Tailwind and gives setup steps: clone, npm install, npm run dev, then open localhost:5173.
+- Check 1: The app already has copy buttons for Git commands, but users need visual feedback after copying. The task would be a success message appears after copying and disappears automatically.
+- Check 2: Add a notification/toast behavior for copy buttons, which is some frontend work. 
+- Check 3: This is React/JavaScript frontend work, which I have a bit of in WEB101
+- Check 4: The issue was opened on June 3, 2026, has no assignee, and shows no branches or pull requests already solving it.
+- Check 5: The issue gives clear requirements: show success notification, auto-dismiss it, keep UI styling consistent, and make it work across all copy buttons.
+- Check 6: The repo has a README and CONTRIBUTING.md. The README says the project uses React/Vite/Tailwind and gives setup steps: clone, npm install, npm run dev, then open localhost:5173.
 
 **Issue:** Feature: Add <RippleButton> Component #7
 
 **Issue Link:** https://github.com/Keshav-poha/Cursors/issues/7
 
-Check 1: The issue asks for a React <RippleButton> that calculates where the user clicked inside the button and spawns an expanding circular div from that exact coordinate.
-Check 2: The issue specifically says to create src/RippleButton.jsx and export it
-Check 3: This is React/JavaScript/CSS work, which I have a bit of in WEB 101
-Check 4: It was opened on June 3, 2026, has good first issue, has no assignee, and shows no branches or pull requests.
-Check 5: The issue gives the feature behavior and file location, but not many implementation hints or examples, which might be an problem. 
-Check 6: The repo has a README, CONTRIBUTING.md, and local setup steps: run npm install, npm run dev, then run the showcase with cd showcase && npm install && npm run dev.
+- Check 1: The issue asks for a React <RippleButton> that calculates where the user clicked inside the button and spawns an expanding circular div from that exact coordinate.
+- Check 2: The issue specifically says to create src/RippleButton.jsx and export it
+- Check 3: This is React/JavaScript/CSS work, which I have a bit of in WEB 101
+- Check 4: It was opened on June 3, 2026, has good first issue, has no assignee, and shows no branches or pull requests.
+- Check 5: The issue gives the feature behavior and file location, but not many implementation hints or examples, which might be an problem. 
+- Check 6: The repo has a README, CONTRIBUTING.md, and local setup steps: run npm install, npm run dev, then run the showcase with cd showcase && npm install && npm run dev.
 
 ---
 
@@ -168,70 +168,69 @@ Using UMPIRE framework (adapted):
 
 I will follow the same pattern:
 
-Projects/
-  Sorting Algorithm Visualizer/
-    README.md
-    project.json
-    index.html
-    style.css
-    script.js
+Projects/ Sorting Algorithm Visualizer/
+ - README.md
+ - project.json
+ - index.html
+ - style.css
+ - script.js
 
 **Plan:** [Step-by-step implementation plan]
 1. Create the new project folder. Projects/Sorting Algorithm Visualizer/
 
 2. Add index.html.
-This file will contain:
-- Page title.
-- Short project description.
-- Controls section.
-- Generate New Array button.
-- Bubble Sort button.
-- Selection Sort button.
-- Optional speed control.
-- Bar container for rendering the array.
+- This file will contain:
+    - Page title.
+    - Short project description.
+    - Controls section.
+    - Generate New Array button.
+    - Bubble Sort button.
+    - Selection Sort button.
+    - Optional speed control.
+    - Bar container for rendering the array.
 
 3. Add style.css.
-This file will define:
-- Dark-themed layout.
-- Responsive page styling.
-- Bar container layout.
-- Bar styles.
-- Button styles.
-- Visual states:
-    - Normal bars.
-    - Comparing bars.
-    - Scanning bars.
-    - Sorted bars.
-- Mobile-friendly layout.
+- This file will define:
+    - Dark-themed layout.
+    - Responsive page styling.
+    - Bar container layout.
+    - Bar styles.
+    - Button styles.
+    - Visual states:
+        - Normal bars.
+        - Comparing bars.
+        - Scanning bars.
+        - Sorted bars.
+    - Mobile-friendly layout.
 
 4. Add script.js.
-This file will implement:
-- Random array generation.
-- Bar rendering.
-- A sleep() helper function for animation delay.
-- A renderBars() or updateBars() function.
-- Bubble Sort animation.
-- Selection Sort animation.
-- Button disabling/enabling during sorting.
-- Final sorted-state coloring.
+- This file will implement:
+    - Random array generation.
+    - Bar rendering.
+    - A sleep() helper function for animation delay.
+    - A renderBars() or updateBars() function.
+    - Bubble Sort animation.
+    - Selection Sort animation.
+    - Button disabling/enabling during sorting.
+    - Final sorted-state coloring.
 
 5. Add project.json.
-This file will include:
-- title: "Sorting Algorithm Visualizer"
-- description: one sentence under 160 characters.
-- author.name: my name.
-- author.github: my GitHub username.
-- tags: relevant tags such as sorting, algorithms, visualizer, and vanilla-js.
-- entry: "index.html".
+- This file will include:
+    - title: "Sorting Algorithm Visualizer"
+    - description: one sentence under 160 characters.
+    - author.name: my name.
+    - author.github: my GitHub username.
+    - tags: relevant tags such as sorting, algorithms, visualizer, and vanilla-js.
+    - entry: "index.html".
 
 6. Add README.md.
-This file will describe:
-- What the project does.
-- Features.
-- Technologies used.
-- How to run it.
-- Algorithms included.
-- What I learned.
+- This file will describe:
+    - What the project does.
+    - Features.
+    - Technologies used.
+    - How to run it.
+    - Algorithms included.
+    - What I learned.
 
 7. Manually test the project locally.
 
@@ -303,6 +302,7 @@ Expected result: The JSON is valid, the title matches the folder name exactly, a
 13. Review README.md.
 
 Expected result: The README explains what the project does and how to run it locally.
+
 ---
 
 ## Testing Strategy
